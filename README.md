@@ -11,7 +11,9 @@
 
 Final-year (4-2) B.Sc. in Computer Science & Engineering student at **Jahangirnagar University**, Bangladesh (expected 2027). My current focus is on undergraduate research—spanning theoretical algorithms, multi-agent LLM systems with convex optimization, and machine learning—alongside full-stack and Android software engineering.
 
-Currently open to **Software Engineering, Full-Stack, and Research** internship and entry-level opportunities.
+### Availability
+
+> Available for **internship and job opportunities** in Software Engineering, Full-Stack Development, Backend Systems, and Applied AI/ML Research. Feel free to reach out via [nirobmondal202@gmail.com](mailto:nirobmondal202@gmail.com) or [LinkedIn](https://www.linkedin.com/in/nirob-mondal-65b394318/).
 
 ---
 
@@ -19,7 +21,7 @@ Currently open to **Software Engineering, Full-Stack, and Research** internship 
 
 | Area | Focus | Status |
 | :--- | :--- | :--- |
-| **Applied AI & Optimization** | **RiskFolio-DS30** — Decoupled multi-agent LLM reasoning paired with a convex Quadratic Programming (Mean-Variance-CVaR) solver for risk-personalized portfolio construction on the Dhaka Stock Exchange (`DS30`). | Research Report & Poster |
+| **Applied AI & Optimization** | **An Empirical Analysis of Risk-Personalized Portfolio Construction Using Multi-Agent Large Language Models: Evidence from the Dhaka Stock Exchange** — Decoupled multi-agent LLM reasoning paired with a convex Quadratic Programming (Mean-Variance-CVaR) solver for risk-personalized portfolio construction on the Dhaka Stock Exchange (`DS30`). | Undergraduate Research (Report & Poster) |
 | **Algorithms & Geometry** | **Online Facility Assignment** on polygons (competitive analysis & geometric proofs) and **String Algorithms** (maximal repeating subsequences). | Active Reading & Analysis |
 | **Machine Learning & Data Mining** | Decision trees, neural networks, logic programming, data warehousing (star schema), and applied ML coursework for `CSE 480`. | 4-2 Coursework & Labs |
 
