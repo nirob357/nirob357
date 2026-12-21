@@ -11,6 +11,8 @@
 
 Final-year (4-2) B.Sc. in Computer Science & Engineering student at **Jahangirnagar University**, Bangladesh (expected 2027). My current focus is on undergraduate research—spanning theoretical algorithms, multi-agent LLM systems with convex optimization, and machine learning—alongside full-stack and Android software engineering.
 
+Currently open to **Software Engineering, Full-Stack, and Research** internship and entry-level opportunities.
+
 ---
 
 ### Research Focus
@@ -27,11 +29,11 @@ Final-year (4-2) B.Sc. in Computer Science & Engineering student at **Jahangirna
 
 | Repository | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[MediAware](https://github.com/nirob357/MediAware)** | Bengali-language multi-module Android health companion with medicine alarm reminders, CameraX prescription capture, Gemini AI lab-report explanations, symptom checks, encrypted SQLCipher storage, and biometric lock. | Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, Gemini AI | [Repo](https://github.com/nirob357/MediAware) |
-| **[PH-Assignment5-frontend](https://github.com/nirob357/PH-Assignment5-frontend)** | **Niramoy** web client — multi-vendor online medicine marketplace featuring Customer, Seller, and Admin dashboards, HTTP-only cookie JWT auth, Google sign-in, and Stripe Checkout. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, shadcn/ui, TanStack Query | [Repo](https://github.com/nirob357/PH-Assignment5-frontend) · [Live](https://ph-assignment5-frontend.vercel.app) |
-| **[PH-Assignemt5-backend](https://github.com/nirob357/PH-Assignemt5-backend)** | **Niramoy** REST API — RBAC workflows, access/refresh cookie JWT auth, SendGrid OTP emails, Cloudinary uploads, stock-aware orders, reviews, and signature-verified Stripe webhooks. | Node.js, TypeScript, Express 5, PostgreSQL, Prisma, Stripe | [Repo](https://github.com/nirob357/PH-Assignemt5-backend) |
-| **[PH-HealthCare-Backend](https://github.com/nirob357/PH-HealthCare-Backend)** | Healthcare appointment & prescription API with 4-role RBAC, doctor schedules, Better Auth + JWT, Stripe payments, `node-cron` unpaid booking expiry, and PDFKit prescriptions sent via Nodemailer. | Node.js, TypeScript, Express 5, PostgreSQL, Prisma 7, Better Auth | [Repo](https://github.com/nirob357/PH-HealthCare-Backend) |
-| **[Vehicle-Rental-System](https://github.com/nirob357/Vehicle-Rental-System)** | Vehicle rental REST API with JWT-based RBAC, availability tracking, automatic price calculation, active-booking deletion guards, and `node-cron` auto-return handling. | Node.js, TypeScript, Express, PostgreSQL (Neon), node-cron | [Repo](https://github.com/nirob357/Vehicle-Rental-System) · [Live](https://vehicle-rental-system-liard.vercel.app) |
+| **[mediaware](https://github.com/nirob357/mediaware)** | Bengali-language multi-module Android health companion with medicine alarm reminders, CameraX prescription capture, Gemini AI lab-report explanations, symptom checks, encrypted SQLCipher storage, and biometric lock. | Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, Gemini AI | [Repo](https://github.com/nirob357/mediaware) |
+| **[niramoy-web](https://github.com/nirob357/niramoy-web)** | **Niramoy** web client (v2) — multi-vendor online medicine marketplace featuring Customer, Seller, and Admin dashboards, HTTP-only cookie JWT auth, Google sign-in, and Stripe Checkout. | Next.js 16, React 19, TypeScript, Tailwind CSS 4, shadcn/ui, TanStack Query | [Repo](https://github.com/nirob357/niramoy-web) · [Live](https://ph-assignment5-frontend.vercel.app) |
+| **[niramoy-api](https://github.com/nirob357/niramoy-api)** | **Niramoy** REST API (v2) — RBAC workflows, access/refresh cookie JWT auth, SendGrid OTP emails, Cloudinary uploads, stock-aware orders, reviews, and signature-verified Stripe webhooks. | Node.js, TypeScript, Express 5, PostgreSQL, Prisma, Stripe | [Repo](https://github.com/nirob357/niramoy-api) |
+| **[healthcare-api](https://github.com/nirob357/healthcare-api)** | Healthcare appointment & prescription API with 4-role RBAC, doctor schedules, Better Auth + JWT, Stripe payments, `node-cron` unpaid booking expiry, and PDFKit prescriptions sent via Nodemailer. | Node.js, TypeScript, Express 5, PostgreSQL, Prisma 7, Better Auth | [Repo](https://github.com/nirob357/healthcare-api) |
+| **[vehicle-rental-api](https://github.com/nirob357/vehicle-rental-api)** | Vehicle rental REST API with JWT-based RBAC, availability tracking, automatic price calculation, active-booking deletion guards, and `node-cron` auto-return handling. | Node.js, TypeScript, Express, PostgreSQL (Neon), node-cron | [Repo](https://github.com/nirob357/vehicle-rental-api) · [Live](https://vehicle-rental-system-liard.vercel.app) |
 
 ---
 
