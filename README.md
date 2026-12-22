@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/nirob-mondal-65b394318/"><img src="https://img.shields.io/badge/LinkedIn-Nirob_Mondal-F8FAFC?style=flat-square&labelColor=FFFFFF" alt="LinkedIn" /></a>
   <a href="https://codeforces.com/profile/Y0u_Cant_See_Me"><img src="https://img.shields.io/badge/Codeforces-Y0u__Cant__See__Me-F8FAFC?style=flat-square&logo=codeforces&logoColor=0F766E&labelColor=FFFFFF" alt="Codeforces" /></a>
   <a href="https://www.facebook.com/nirob.mondal.3386"><img src="https://img.shields.io/badge/Facebook-nirob.mondal.3386-F8FAFC?style=flat-square&logo=facebook&logoColor=0F766E&labelColor=FFFFFF" alt="Facebook" /></a>
+  <a href="https://github.com/nirob357/nirob357/blob/main/assets/resume/Nirob_Mondal_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0F766E?style=flat-square&logo=readthedocs&logoColor=FFFFFF&labelColor=0F766E" alt="Resume PDF" /></a>
 </p>
 
 Final-year (4-2) B.Sc. in Computer Science & Engineering student at **Jahangirnagar University**, Bangladesh (expected 2027). My current focus is on undergraduate research—spanning theoretical algorithms, multi-agent LLM systems with convex optimization, and machine learning—alongside full-stack and Android software engineering.
@@ -85,5 +86,6 @@ Final-year (4-2) B.Sc. in Computer Science & Engineering student at **Jahangirna
   <a href="https://www.linkedin.com/in/nirob-mondal-65b394318/">LinkedIn</a> ·
   <a href="https://codeforces.com/profile/Y0u_Cant_See_Me">Codeforces</a> ·
   <a href="https://www.facebook.com/nirob.mondal.3386">Facebook</a> ·
-  <a href="https://github.com/nirob357">GitHub</a>
+  <a href="https://github.com/nirob357">GitHub</a> ·
+  <a href="https://github.com/nirob357/nirob357/blob/main/assets/resume/Nirob_Mondal_Resume.pdf">Resume</a>
 </sub>
