@@ -61,6 +61,17 @@ Final-year (4-2) B.Sc. in Computer Science & Engineering student at **Jahangirna
 
 ---
 
+### Certifications & Workshops
+
+| Title | Issuer | Date | Links / ID |
+| :--- | :--- | :--- | :--- |
+| **Next Level AI-Driven Software Engineering Bootcamp** | Programming Hero | — | ID: `PHL2B6L2B602671292` · [PDF](https://github.com/nirob357/nirob357/blob/main/assets/certificates/programming-hero-next-level-ai-swe-bootcamp.pdf) |
+| **DUET CSE Carnival 2026 — AI Hackathon** | Dept. of CSE, DUET | Jun 2026 | SN: `DCC261062` · [PDF](https://github.com/nirob357/nirob357/blob/main/assets/certificates/duet-cse-carnival-ai-hackathon-2026.pdf) |
+| **Public Key Infrastructure (PKI) Training** | Office of the CCA, ICT Division | Jun 2026 | [PDF](https://github.com/nirob357/nirob357/blob/main/assets/certificates/cca-ict-pki-training-2026.pdf) |
+| **Responsive Web Design** (300 hrs) | freeCodeCamp.org | Aug 2025 | [Verify](https://www.freecodecamp.org/certification/nirob202/responsive-web-design) · [PDF](https://github.com/nirob357/nirob357/blob/main/assets/certificates/freecodecamp-responsive-web-design-2025.pdf) |
+
+---
+
 ### GitHub Overview
 
 <p align="left">
